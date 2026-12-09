@@ -13,6 +13,7 @@ Inclusion criteria: links must work and content should be reproducible. Resource
 
 ## Contents
 
+- [Promotion](#promotion)
 - [Model details](#model-details)
 - [Capabilities](#capabilities)
 - [Official resources](#official-resources)
@@ -24,6 +25,14 @@ Inclusion criteria: links must work and content should be reproducible. Resource
 - [Benchmarks](#benchmarks)
 - [Contributing](#contributing)
 - [License](#license)
+
+## Promotion
+
+> Promotional content. It does not affect the list's inclusion criteria.
+
+[bestapi.fugue.pro](https://bestapi.fugue.pro) is an AI API relay. The operator advertises it as stable, secure, and low-cost, with a unified endpoint for common models and usage-based billing.
+
+Third-party service: check availability, key handling, and billing terms before use.
 
 ## Model details
 
